@@ -206,10 +206,10 @@ function SentimentAnalyzer() {
             </div>
             <div>
               <h3 className="font-semibold text-gray-900 mb-2">
-                Machine Learning
+                Machine Learning Model
               </h3>
               <p className="text-sm text-gray-600">
-                Multinomial Naive Bayes with TF-IDF vectorization
+                Sentiment analysis powered by Logistic Regression
               </p>
             </div>
             <div>
@@ -219,9 +219,8 @@ function SentimentAnalyzer() {
               </p>
             </div>
           </div>
-          <p className="text-gray-500 text-sm">
-            Built with ❤️ to showcase full-stack development and machine
-            learning skills
+          <p className="text-gray-500 text-sm mt-2">
+            &copy; 2025 Boluwatife Omotosho. All rights reserved.
           </p>
         </footer>
       </div>
