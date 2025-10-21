@@ -19,7 +19,7 @@ function SentimentAnalyzer() {
       try {
         console.log("Testing backend connection...");
         const response = await axios.get(`${API_BASE_URL}/health`, {
-          timeout: 5000,
+          timeout: 15000,
         });
         console.log("Connection test response:", response.data);
         setConnectionStatus("connected");
